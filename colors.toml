@@ -1,0 +1,41 @@
+# Uranus: Methane Ice & Polar Cyan-Opal (Planet Uranus).
+# Deep abyssal ice-cyan charcoal surfaces, polar-hood frost foregrounds,
+# frosted methane-aqua accents, and Uranian aurora, ring-dust, and
+# deep-troposphere ANSI highlights.
+
+mode = "dark"
+
+accent = "#92e4ec"
+selection = "#1d373d"
+muted = "#85a3a8"
+
+splash_background = "#060e10"
+splash_foreground = "#e8f4f5"
+splash_accent = "#92e4ec"
+splash_error = "#e0848a"
+
+background = "#0a1517"
+dark_background = "#0f1c1f"
+darker_background = "#060e10"
+lighter_background = "#17272b"
+
+foreground = "#e8f4f5"
+dark_foreground = "#6f8d92"
+light_foreground = "#cce0e3"
+bright_foreground = "#f4fbfc"
+
+red = "#e0848a"
+yellow = "#e4d590"
+orange = "#dfb082"
+green = "#8fd4b8"
+cyan = "#92e4ec"
+blue = "#7eb8e8"
+magenta = "#c29ce6"
+brown = "#a89b8e"
+
+bright_red = "#f09fa4"
+bright_yellow = "#f2e5aa"
+bright_green = "#abe5cd"
+bright_cyan = "#b2f0f6"
+bright_blue = "#9fd0f5"
+bright_magenta = "#d6b8f2"
